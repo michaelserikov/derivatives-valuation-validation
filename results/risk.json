@@ -1,0 +1,179 @@
+{
+ "history_start": "2016-12-16",
+ "history_end": "2026-12-15",
+ "n_days": 2480,
+ "window": 250,
+ "valuation": {
+  "date": "2026-12-15",
+  "strikes": {
+   "irs": 0.03376575002038999,
+   "swpt": 0.031802937786516175,
+   "fx": 1.0939739055532542,
+   "spx": 6893.46
+  },
+  "position_values_eur": {
+   "IRS 10y payer": 0.0,
+   "Short 1y5y payer swaption": -143393.59195184795,
+   "Long 1y EUR call": 216556.7380048202,
+   "Long 1y S&P 500 put": 828541.281743062
+  },
+  "portfolio_value_eur": 901704.4277960341,
+  "fx_vol": 0.055780827440428525,
+  "dv01_parallel_eur_per_bp": {
+   "IRS 10y payer": 8826.53061635652,
+   "Short 1y5y payer swaption": -2258.5559456383635,
+   "Long 1y EUR call": -497.46246030618204,
+   "Long 1y S&P 500 put": 0.0
+  },
+  "dv01_parallel_total": 6070.512210411975,
+  "key_rate_dv01_total": {
+   "1": 19.299526022905525,
+   "2": 93.8981102139339,
+   "5": -1600.1466270179387,
+   "10": 7551.121649666786,
+   "20": 6.338487881507593,
+   "30": 0.0
+  },
+  "key_rate_dv01_by_position": {
+   "1": {
+    "IRS 10y payer": 28.397620907560928,
+    "Short 1y5y payer swaption": 488.3643654215266,
+    "Long 1y EUR call": -497.46246030618204,
+    "Long 1y S&P 500 put": 0.0
+   },
+   "2": {
+    "IRS 10y payer": 146.59141147843613,
+    "Short 1y5y payer swaption": -52.693301264502225,
+    "Long 1y EUR call": 0.0,
+    "Long 1y S&P 500 put": 0.0
+   },
+   "5": {
+    "IRS 10y payer": 568.7880543189806,
+    "Short 1y5y payer swaption": -2168.9346813369193,
+    "Long 1y EUR call": 0.0,
+    "Long 1y S&P 500 put": 0.0
+   },
+   "10": {
+    "IRS 10y payer": 8076.414993772874,
+    "Short 1y5y payer swaption": -525.2933441060886,
+    "Long 1y EUR call": 0.0,
+    "Long 1y S&P 500 put": 0.0
+   },
+   "20": {
+    "IRS 10y payer": 6.338487881507593,
+    "Short 1y5y payer swaption": 0.0,
+    "Long 1y EUR call": 0.0,
+    "Long 1y S&P 500 put": 0.0
+   },
+   "30": {
+    "IRS 10y payer": 0.0,
+    "Short 1y5y payer swaption": 0.0,
+    "Long 1y EUR call": 0.0,
+    "Long 1y S&P 500 put": 0.0
+   }
+  },
+  "key_rate_sum_total": 6070.511146767193,
+  "var99_1d_eur": 283810.65402884985,
+  "es975_1d_eur": 290238.98942907515
+ },
+ "backtest": {
+  "n_days": 2229,
+  "start": "2017-12-19",
+  "end": "2026-12-15",
+  "exceptions": 33,
+  "expected_exceptions": 22.29,
+  "exception_rate": 0.014804845222072678,
+  "kupiec_lr": 4.528445314794794,
+  "kupiec_p": 0.03333588912583041,
+  "christoffersen_lr": 0.9922925079449669,
+  "christoffersen_p": 0.31918271031039624,
+  "mean_var99": 200050.64849371617,
+  "mean_es975": 210681.52913226877,
+  "mean_loss_on_exception_days": 320094.3291589574,
+  "mean_var99_on_exception_days": 238129.77994830208
+ },
+ "pnl_explain": [
+  {
+   "date": "2018-09-27",
+   "full_revaluation": -52667.22894516931,
+   "delta_gamma": -52665.923913528095,
+   "delta_only": -53285.13379664355,
+   "residual": -1.3050316412118264,
+   "residual_pct_of_abs_full": 2.4778817252194265e-05
+  },
+  {
+   "date": "2018-10-08",
+   "full_revaluation": 18180.893928407924,
+   "delta_gamma": 18100.3589608761,
+   "delta_only": 17036.8517341958,
+   "residual": 80.5349675318248,
+   "residual_pct_of_abs_full": 0.0044296483907200895
+  },
+  {
+   "date": "2018-10-23",
+   "full_revaluation": 36635.35032991122,
+   "delta_gamma": 36508.72877873331,
+   "delta_only": 35227.2592129157,
+   "residual": 126.62155117790826,
+   "residual_pct_of_abs_full": 0.003456266967222833
+  },
+  {
+   "date": "2019-10-14",
+   "full_revaluation": -44053.39352315571,
+   "delta_gamma": -43948.02070633588,
+   "delta_only": -45378.55798308777,
+   "residual": -105.37281681982859,
+   "residual_pct_of_abs_full": 0.002391934159724645
+  },
+  {
+   "date": "2021-11-09",
+   "full_revaluation": 4307.278049701359,
+   "delta_gamma": 4256.632406405679,
+   "delta_only": 3863.932074431679,
+   "residual": 50.6456432956802,
+   "residual_pct_of_abs_full": 0.011758155083392322
+  },
+  {
+   "date": "2021-11-26",
+   "full_revaluation": 409359.53213012044,
+   "delta_gamma": 404240.54147296207,
+   "delta_only": 331869.55207370175,
+   "residual": 5118.990657158371,
+   "residual_pct_of_abs_full": 0.012504877144356396
+  },
+  {
+   "date": "2023-10-30",
+   "full_revaluation": -76324.18484516651,
+   "delta_gamma": -77227.40608303738,
+   "delta_only": -81216.52752942493,
+   "residual": 903.2212378708646,
+   "residual_pct_of_abs_full": 0.011834010932487071
+  },
+  {
+   "date": "2024-03-25",
+   "full_revaluation": 49458.578683002444,
+   "delta_gamma": 49692.32200243456,
+   "delta_only": 49859.054877302355,
+   "residual": -233.7433194321129,
+   "residual_pct_of_abs_full": 0.004726041986169005
+  },
+  {
+   "date": "2024-11-20",
+   "full_revaluation": 34700.233007606934,
+   "delta_gamma": 34667.3776610763,
+   "delta_only": 33880.79203353208,
+   "residual": 32.85534653063223,
+   "residual_pct_of_abs_full": 0.0009468335997464262
+  },
+  {
+   "date": "2025-09-05",
+   "full_revaluation": -106.26790932845324,
+   "delta_gamma": -23.052233642631904,
+   "delta_only": -332.7369225341017,
+   "residual": -83.21567568582134,
+   "residual_pct_of_abs_full": 0.7830743656452112
+  }
+ ],
+ "pnl_explain_max_abs_residual": 5118.990657158371,
+ "pnl_explain_median_abs_full": 40344.371926533466
+}

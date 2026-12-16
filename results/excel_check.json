@@ -1,0 +1,54 @@
+{
+ "engine": "formulas (Python library), not Excel or LibreOffice",
+ "rows": [
+  {
+   "item": "equity_call",
+   "python": 793.1744847071784,
+   "excel_formula_recalculated": 793.1744847071786,
+   "rel_diff": 2.866628715712825e-16,
+   "passed": 1.0
+  },
+  {
+   "item": "equity_put",
+   "python": 571.1516184044527,
+   "excel_formula_recalculated": 571.1516184044531,
+   "rel_diff": 5.971453151400002e-16,
+   "passed": 1.0
+  },
+  {
+   "item": "fx_call",
+   "python": 0.023243034690057562,
+   "excel_formula_recalculated": 0.023243034690057285,
+   "rel_diff": 1.1941459446128881e-14,
+   "passed": 1.0
+  },
+  {
+   "item": "fx_put",
+   "python": 0.02324303469005735,
+   "excel_formula_recalculated": 0.023243034690057396,
+   "rel_diff": 1.940487159995961e-15,
+   "passed": 1.0
+  },
+  {
+   "item": "swaption_payer",
+   "python": 143393.59195184798,
+   "excel_formula_recalculated": 143393.59195184798,
+   "rel_diff": 0.0,
+   "passed": 1.0
+  },
+  {
+   "item": "swaption_receiver",
+   "python": 143393.59195184798,
+   "excel_formula_recalculated": 143393.59195184798,
+   "rel_diff": 0.0,
+   "passed": 1.0
+  },
+  {
+   "item": "irs5_par",
+   "python": 0.031371475308352444,
+   "excel_formula_recalculated": 0.031371475308352485,
+   "rel_diff": 1.3271088788214804e-15,
+   "passed": true
+  }
+ ]
+}

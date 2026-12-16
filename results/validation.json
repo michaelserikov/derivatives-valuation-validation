@@ -1,0 +1,1197 @@
+{
+ "benchmark": [
+  {
+   "check": "IRS 5y payer NPV",
+   "value": 63322.34410260623,
+   "reference": 63322.34410260548,
+   "difference": 7.494236342608929e-10,
+   "metric": 7.494236342608929e-10,
+   "tolerance": 10.0,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": "tolerance 1e-6 x notional"
+  },
+  {
+   "check": "IRS 5y receiver NPV",
+   "value": -63322.34410260623,
+   "reference": -63322.34410260548,
+   "difference": 7.494236342608929e-10,
+   "metric": 7.494236342608929e-10,
+   "tolerance": 10.0,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": "tolerance 1e-6 x notional"
+  },
+  {
+   "check": "IRS 5y par rate",
+   "value": 0.031371475308352444,
+   "reference": 0.03137147530835243,
+   "difference": 1.3877787807814457e-17,
+   "metric": 1.3877787807814457e-17,
+   "tolerance": 1e-10,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "IRS 10y payer NPV",
+   "value": 323996.48979589244,
+   "reference": 323996.4897958902,
+   "difference": 2.270098775625229e-09,
+   "metric": 2.270098775625229e-09,
+   "tolerance": 10.0,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": "tolerance 1e-6 x notional"
+  },
+  {
+   "check": "IRS 10y receiver NPV",
+   "value": -323996.48979589244,
+   "reference": -323996.4897958902,
+   "difference": 2.270098775625229e-09,
+   "metric": 2.270098775625229e-09,
+   "tolerance": 10.0,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": "tolerance 1e-6 x notional"
+  },
+  {
+   "check": "IRS 10y par rate",
+   "value": 0.033765750020389985,
+   "reference": 0.03376575002038996,
+   "difference": 2.7755575615628914e-17,
+   "metric": 2.7755575615628914e-17,
+   "tolerance": 1e-10,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Cap 5y ATM Bachelier",
+   "value": 0.0202492447036759,
+   "reference": 0.020249244703675895,
+   "difference": 3.469446951953614e-18,
+   "metric": 1.7133710430808302e-16,
+   "tolerance": 1e-06,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Floor 5y ATM Bachelier",
+   "value": 0.020249244703675888,
+   "reference": 0.020249244703675888,
+   "difference": 0.0,
+   "metric": 0.0,
+   "tolerance": 1e-06,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Cap 5y ATM+100bp Bachelier",
+   "value": 0.006253441472598087,
+   "reference": 0.006253441472598087,
+   "difference": 0.0,
+   "metric": 0.0,
+   "tolerance": 1e-06,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Floor 5y ATM+100bp Bachelier",
+   "value": 0.048421129620411466,
+   "reference": 0.048421129620411466,
+   "difference": 0.0,
+   "metric": 0.0,
+   "tolerance": 1e-06,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Cap 5y ATM-100bp Bachelier",
+   "value": 0.04849546113161575,
+   "reference": 0.04849546113161574,
+   "difference": 6.938893903907228e-18,
+   "metric": 1.4308336784498666e-16,
+   "tolerance": 1e-06,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Floor 5y ATM-100bp Bachelier",
+   "value": 0.006327772983802356,
+   "reference": 0.006327772983802356,
+   "difference": 0.0,
+   "metric": 0.0,
+   "tolerance": 1e-06,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Cap 5y ATM shifted Black",
+   "value": 0.021475732007375313,
+   "reference": 0.021475732007375313,
+   "difference": 0.0,
+   "metric": 0.0,
+   "tolerance": 1e-06,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Floor 5y ATM shifted Black",
+   "value": 0.021475732007375313,
+   "reference": 0.021475732007375316,
+   "difference": 3.469446951953614e-18,
+   "metric": 1.6155197647102867e-16,
+   "tolerance": 1e-06,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Cap 5y ATM+100bp shifted Black",
+   "value": 0.008415773997329417,
+   "reference": 0.008415773997329418,
+   "difference": 1.734723475976807e-18,
+   "metric": 2.0612762136046995e-16,
+   "tolerance": 1e-06,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Floor 5y ATM+100bp shifted Black",
+   "value": 0.05058346214514278,
+   "reference": 0.050583462145142796,
+   "difference": 1.3877787807814457e-17,
+   "metric": 2.743542497742427e-16,
+   "tolerance": 1e-06,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Cap 5y ATM-100bp shifted Black",
+   "value": 0.048075509041239056,
+   "reference": 0.04807550904123906,
+   "difference": 6.938893903907228e-18,
+   "metric": 1.4433323832213738e-16,
+   "tolerance": 1e-06,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Floor 5y ATM-100bp shifted Black",
+   "value": 0.005907820893425657,
+   "reference": 0.005907820893425661,
+   "difference": 4.336808689942018e-18,
+   "metric": 7.340792431212841e-16,
+   "tolerance": 1e-06,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Swaption 1y5y payer ATM (Bachelier)",
+   "value": 0.014339359195184798,
+   "reference": 0.014339359195184951,
+   "difference": 1.5265566588595902e-16,
+   "metric": 1.0645919654291082e-14,
+   "tolerance": 1e-06,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Swaption 1y5y receiver ATM (Bachelier)",
+   "value": 0.014339359195184798,
+   "reference": 0.01433935919518464,
+   "difference": 1.5785983631388945e-16,
+   "metric": 1.100884873341488e-14,
+   "tolerance": 1e-06,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Swaption 5y5y payer ATM (Bachelier)",
+   "value": 0.02845867574827288,
+   "reference": 0.02845867574827282,
+   "difference": 5.898059818321144e-17,
+   "metric": 2.072499743309069e-15,
+   "tolerance": 1e-06,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Swaption 5y5y receiver ATM (Bachelier)",
+   "value": 0.02845867574827288,
+   "reference": 0.028458675748272932,
+   "difference": 5.204170427930421e-17,
+   "metric": 1.82867624409623e-15,
+   "tolerance": 1e-06,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "FX option 1y ATM-forward call",
+   "value": 0.023243034690057562,
+   "reference": 0.02324303469005735,
+   "difference": 2.1163626406917047e-16,
+   "metric": 2.1163626406917047e-16,
+   "tolerance": 1e-08,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": "USD per 1 EUR"
+  },
+  {
+   "check": "FX option 1y ATM-forward put",
+   "value": 0.02324303469005735,
+   "reference": 0.02324303469005735,
+   "difference": 0.0,
+   "metric": 0.0,
+   "tolerance": 1e-08,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": "USD per 1 EUR"
+  },
+  {
+   "check": "FX option 1y 25-delta call",
+   "value": 0.008760630383688307,
+   "reference": 0.008760630383688253,
+   "difference": 5.377642775528102e-17,
+   "metric": 5.377642775528102e-17,
+   "tolerance": 1e-08,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": "USD per 1 EUR"
+  },
+  {
+   "check": "FX option 1y 25-delta put",
+   "value": 0.009267674364891725,
+   "reference": 0.009267674364891725,
+   "difference": 0.0,
+   "metric": 0.0,
+   "tolerance": 1e-08,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": "USD per 1 EUR"
+  },
+  {
+   "check": "Equity option 3m ATM call",
+   "value": 370.71778655694754,
+   "reference": 370.71778655694754,
+   "difference": 0.0,
+   "metric": 0.0,
+   "tolerance": 1e-08,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": "USD per index unit"
+  },
+  {
+   "check": "Equity option 3m ATM put",
+   "value": 318.9589759203299,
+   "reference": 318.9589759203299,
+   "difference": 0.0,
+   "metric": 0.0,
+   "tolerance": 1e-08,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": "USD per index unit"
+  },
+  {
+   "check": "Equity option 12m ATM call",
+   "value": 793.1744847071784,
+   "reference": 793.1744847071793,
+   "difference": 9.094947017729282e-13,
+   "metric": 9.094947017729282e-13,
+   "tolerance": 1e-08,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": "USD per index unit"
+  },
+  {
+   "check": "Equity option 12m ATM put",
+   "value": 571.1516184044527,
+   "reference": 571.1516184044523,
+   "difference": 4.547473508864641e-13,
+   "metric": 4.547473508864641e-13,
+   "tolerance": 1e-08,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": "USD per index unit"
+  },
+  {
+   "check": "Up-and-out call 1y (barrier 120%), MC vs analytic",
+   "value": 45.04330937142572,
+   "reference": 44.96785652292749,
+   "difference": 0.0754528484982302,
+   "metric": 0.0754528484982302,
+   "tolerance": 0.4789356636013168,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": "MC standard error 0.1596, tolerance 3 SE",
+   "se": 0.15964522120043892,
+   "z": 0.47262829373074117
+  }
+ ],
+ "parity": [
+  {
+   "check": "Cap-floor parity 5y K=2.08% bachelier",
+   "value": 0.042167688147813395,
+   "reference": 0.04216768814781339,
+   "difference": 6.938893903907228e-18,
+   "metric": 6.938893903907228e-18,
+   "tolerance": 1e-10,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Cap-floor parity 5y K=2.08% black",
+   "value": 0.0421676881478134,
+   "reference": 0.04216768814781339,
+   "difference": 1.3877787807814457e-17,
+   "metric": 1.3877787807814457e-17,
+   "tolerance": 1e-10,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Cap-floor parity 5y K=3.08% bachelier",
+   "value": 1.0408340855860843e-17,
+   "reference": 9.86623976961809e-18,
+   "difference": 5.421010862427522e-19,
+   "metric": 5.421010862427522e-19,
+   "tolerance": 1e-10,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Cap-floor parity 5y K=3.08% black",
+   "value": 0.0,
+   "reference": 9.86623976961809e-18,
+   "difference": 9.86623976961809e-18,
+   "metric": 9.86623976961809e-18,
+   "tolerance": 1e-10,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Cap-floor parity 5y K=4.08% bachelier",
+   "value": -0.04216768814781338,
+   "reference": -0.042167688147813374,
+   "difference": 6.938893903907228e-18,
+   "metric": 6.938893903907228e-18,
+   "tolerance": 1e-10,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Cap-floor parity 5y K=4.08% black",
+   "value": -0.04216768814781337,
+   "reference": -0.042167688147813374,
+   "difference": 6.938893903907228e-18,
+   "metric": 6.938893903907228e-18,
+   "tolerance": 1e-10,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Swaption parity 1y5y K=S-50bp",
+   "value": 0.022464651999212652,
+   "reference": 0.022464651999212656,
+   "difference": 3.469446951953614e-18,
+   "metric": 3.469446951953614e-18,
+   "tolerance": 1e-10,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Swaption parity 1y5y K=S+0bp",
+   "value": 0.0,
+   "reference": 0.0,
+   "difference": 0.0,
+   "metric": 0.0,
+   "tolerance": 1e-10,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Swaption parity 1y5y K=S+50bp",
+   "value": -0.022464651999212642,
+   "reference": -0.02246465199921264,
+   "difference": 3.469446951953614e-18,
+   "metric": 3.469446951953614e-18,
+   "tolerance": 1e-10,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Swaption parity 5y5y K=S-50bp",
+   "value": 0.019933368001114875,
+   "reference": 0.01993336800111488,
+   "difference": 3.469446951953614e-18,
+   "metric": 3.469446951953614e-18,
+   "tolerance": 1e-10,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Swaption parity 5y5y K=S+0bp",
+   "value": 0.0,
+   "reference": 0.0,
+   "difference": 0.0,
+   "metric": 0.0,
+   "tolerance": 1e-10,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Swaption parity 5y5y K=S+50bp",
+   "value": -0.019933368001114875,
+   "reference": -0.01993336800111488,
+   "difference": 3.469446951953614e-18,
+   "metric": 3.469446951953614e-18,
+   "tolerance": 1e-10,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "FX put-call parity K=1.0393",
+   "value": 0.052230492174112464,
+   "reference": 0.05223049217411217,
+   "difference": 2.914335439641036e-16,
+   "metric": 2.914335439641036e-16,
+   "tolerance": 1e-10,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "FX put-call parity K=1.0940",
+   "value": 2.1163626406917047e-16,
+   "reference": 0.0,
+   "difference": 2.1163626406917047e-16,
+   "metric": 2.1163626406917047e-16,
+   "tolerance": 1e-10,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "FX put-call parity K=1.1487",
+   "value": -0.05223049217411196,
+   "reference": -0.05223049217411217,
+   "difference": 2.1510571102112408e-16,
+   "metric": 2.1510571102112408e-16,
+   "tolerance": 1e-10,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Equity parity 3m K=90% S",
+   "value": 733.7227829025396,
+   "reference": 733.7227829025405,
+   "difference": 9.094947017729282e-13,
+   "metric": 9.094947017729282e-13,
+   "tolerance": 6.89346e-07,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": "tolerance 1e-10 x spot"
+  },
+  {
+   "check": "Equity parity 3m K=100% S",
+   "value": 51.758810636617625,
+   "reference": 51.758810636618364,
+   "difference": 7.389644451905042e-13,
+   "metric": 7.389644451905042e-13,
+   "tolerance": 6.89346e-07,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": "tolerance 1e-10 x spot"
+  },
+  {
+   "check": "Equity parity 3m K=110% S",
+   "value": -630.2051616293056,
+   "reference": -630.2051616293056,
+   "difference": 0.0,
+   "metric": 0.0,
+   "tolerance": 6.89346e-07,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": "tolerance 1e-10 x spot"
+  },
+  {
+   "check": "Equity parity 12m K=90% S",
+   "value": 880.2630798121482,
+   "reference": 880.2630798121481,
+   "difference": 1.1368683772161603e-13,
+   "metric": 1.1368683772161603e-13,
+   "tolerance": 6.89346e-07,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": "tolerance 1e-10 x spot"
+  },
+  {
+   "check": "Equity parity 12m K=100% S",
+   "value": 222.02286630272567,
+   "reference": 222.02286630272647,
+   "difference": 7.958078640513122e-13,
+   "metric": 7.958078640513122e-13,
+   "tolerance": 6.89346e-07,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": "tolerance 1e-10 x spot"
+  },
+  {
+   "check": "Equity parity 12m K=110% S",
+   "value": -436.2173472066971,
+   "reference": -436.217347206697,
+   "difference": 1.1368683772161603e-13,
+   "metric": 1.1368683772161603e-13,
+   "tolerance": 6.89346e-07,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": "tolerance 1e-10 x spot"
+  },
+  {
+   "check": "MC put-call parity 1y ATM (same paths)",
+   "value": 222.18275064924785,
+   "reference": 222.02286630272647,
+   "difference": 0.1598843465213804,
+   "metric": 0.1598843465213804,
+   "tolerance": 1.3177950959334368,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": "standard error 0.4393, tolerance 3 SE",
+   "z": 0.36398150292431275
+  }
+ ],
+ "greeks": [
+  {
+   "check": "Equity 1y ATM call delta",
+   "value": 0.593872942481448,
+   "reference": 0.5938724390176102,
+   "difference": 5.03463837731033e-07,
+   "metric": 8.477642750417378e-07,
+   "tolerance": 0.0001,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Equity 1y ATM call gamma",
+   "value": 0.00021756218907373806,
+   "reference": 0.00021756201814410598,
+   "difference": 1.7092963207495336e-10,
+   "metric": 7.856593422558489e-07,
+   "tolerance": 0.0001,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Equity 1y ATM call vega",
+   "value": 2625.9814649672094,
+   "reference": 2625.981460398634,
+   "difference": 4.568575150187826e-06,
+   "metric": 1.7397591030571474e-09,
+   "tolerance": 0.0001,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Equity 1y ATM put delta",
+   "value": -0.39321119253883974,
+   "reference": -0.3932116960027452,
+   "difference": 5.034639054546375e-07,
+   "metric": 1.2803889369840174e-06,
+   "tolerance": 0.0001,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Equity 1y ATM put gamma",
+   "value": 0.00021756218907373806,
+   "reference": 0.0002175620181225743,
+   "difference": 1.7095116376089278e-10,
+   "metric": 7.857583103709721e-07,
+   "tolerance": 0.0001,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Equity 1y ATM put vega",
+   "value": 2625.9814649672094,
+   "reference": 2625.9814604003395,
+   "difference": 4.5668698476220015e-06,
+   "metric": 1.7391097067858838e-09,
+   "tolerance": 0.0001,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "FX 1y ATM-forward call delta",
+   "value": 0.49746244208157264,
+   "reference": 0.49746070270150744,
+   "difference": 1.739380065202134e-06,
+   "metric": 3.4965175254171153e-06,
+   "tolerance": 0.0001,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "FX 1y ATM-forward call gamma",
+   "value": 6.48288108394267,
+   "reference": 6.482709488363689,
+   "difference": 0.00017159557898072109,
+   "metric": 2.6469731412263824e-05,
+   "tolerance": 0.0001,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "FX 1y ATM-forward call vega",
+   "value": 0.41657697913040653,
+   "reference": 0.416576978956619,
+   "difference": 1.737875399143718e-10,
+   "metric": 4.1717989397697724e-10,
+   "tolerance": 0.0001,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Swaption 1y5y (Bachelier) delta",
+   "value": 0.4012936743170762,
+   "reference": 0.40129369949088145,
+   "difference": 2.5173805262568294e-08,
+   "metric": 6.273162348301538e-08,
+   "tolerance": 0.0001,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Swaption 1y5y (Bachelier) gamma",
+   "value": 48.33351460035615,
+   "reference": 48.33350870144664,
+   "difference": 5.8989095137462755e-06,
+   "metric": 1.2204596091261463e-07,
+   "tolerance": 0.0001,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Swaption 1y5y (Bachelier) vega",
+   "value": 0.38666811680284924,
+   "reference": 0.3866681166178089,
+   "difference": 1.8504031640276253e-10,
+   "metric": 4.785507479161007e-10,
+   "tolerance": 0.0001,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "IRS 5y payer DV01 (per 1bp)",
+   "value": 4740.517657129754,
+   "reference": 4740.517848847438,
+   "difference": 0.00019171768326486927,
+   "metric": 4.0442350261687466e-08,
+   "tolerance": 0.0001,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": "analytic derivative vs central bump"
+  },
+  {
+   "check": "IRS 10y payer DV01 (per 1bp)",
+   "value": 8656.04296352514,
+   "reference": 8656.044315916428,
+   "difference": 0.0013523912875825772,
+   "metric": 1.5623664092105536e-07,
+   "tolerance": 0.0001,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": "analytic derivative vs central bump"
+  }
+ ],
+ "hull_white": [
+  {
+   "check": "HW European 1y5y: tree vs Jamshidian",
+   "value": 0.014332307744717207,
+   "reference": 0.0143335897135948,
+   "difference": 1.2819688775932842e-06,
+   "metric": 8.94380893557593e-05,
+   "tolerance": 0.005,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": "192 steps per year"
+  },
+  {
+   "check": "HW European 2y4y: tree vs Jamshidian",
+   "value": 0.015993895170957343,
+   "reference": 0.015988874024563136,
+   "difference": 5.021146394206671e-06,
+   "metric": 0.00031404002473800615,
+   "tolerance": 0.005,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": "192 steps per year"
+  },
+  {
+   "check": "HW European 3y3y: tree vs Jamshidian",
+   "value": 0.014497592990565907,
+   "reference": 0.014493659052811667,
+   "difference": 3.933937754239947e-06,
+   "metric": 0.0002714247478780585,
+   "tolerance": 0.005,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": "192 steps per year"
+  },
+  {
+   "check": "HW European 4y2y: tree vs Jamshidian",
+   "value": 0.01101319878556293,
+   "reference": 0.011011915531830205,
+   "difference": 1.2832537327252952e-06,
+   "metric": 0.00011653319797232548,
+   "tolerance": 0.005,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": "192 steps per year"
+  },
+  {
+   "check": "HW European 5y1y: tree vs Jamshidian",
+   "value": 0.006073007808989483,
+   "reference": 0.0060734812391545715,
+   "difference": 4.7343016508841207e-07,
+   "metric": 7.79503791065161e-05,
+   "tolerance": 0.005,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": "192 steps per year"
+  },
+  {
+   "check": "HW Bermudan 1y5y: tree vs Longstaff-Schwartz",
+   "value": 0.021450836790134882,
+   "reference": 0.021443728109860425,
+   "difference": 7.108680274457019e-06,
+   "metric": 7.108680274457019e-06,
+   "tolerance": 6.397482301452562e-05,
+   "tolerance_type": "abs",
+   "passed": true,
+   "note": "LSMC standard error 2.13e-05",
+   "z": 0.33335052476079424
+  },
+  {
+   "check": "HW Bermudan >= max of co-terminal Europeans at the same strike (tree)",
+   "value": 0.021443728109860425,
+   "reference": 0.01616420867316531,
+   "difference": 0.005279519436695114,
+   "metric": 0.005279519436695114,
+   "tolerance": 0.0,
+   "tolerance_type": "ge",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "HW Bermudan >= max of co-terminal Europeans at the same strike (LSMC)",
+   "value": 0.021450836790134882,
+   "reference": 0.01616420867316531,
+   "difference": 0.005286628116969571,
+   "metric": 0.005286628116969571,
+   "tolerance": 0.0,
+   "tolerance_type": "ge",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "HW Bermudan 1y5y: own tree vs QuantLib TreeSwaptionEngine",
+   "value": 214437.28109860426,
+   "reference": 214910.89606566253,
+   "difference": 473.6149670582672,
+   "metric": 0.0022037736370219304,
+   "tolerance": 0.01,
+   "tolerance_type": "rel",
+   "passed": true,
+   "note": "notional 10m, QuantLib 500 time steps"
+  }
+ ],
+ "hull_white_info": {
+  "a": 0.01940536284461573,
+  "sigma": 0.00824693931122265,
+  "calibration": [
+   {
+    "expiry": 1,
+    "tenor": 5,
+    "strike": 0.027623687260436458,
+    "market_price": 0.014344487219775177,
+    "jamshidian_price": 0.0143335897135948,
+    "tree_price": 0.014332307744717207,
+    "calibration_error_rel": -0.0007596999469839938
+   },
+   {
+    "expiry": 2,
+    "tenor": 4,
+    "strike": 0.027722700488566343,
+    "market_price": 0.01600846152697235,
+    "jamshidian_price": 0.015988874024563136,
+    "tree_price": 0.015993895170957343,
+    "calibration_error_rel": -0.001223571820203384
+   },
+   {
+    "expiry": 3,
+    "tenor": 3,
+    "strike": 0.02820335078755535,
+    "market_price": 0.01450172350011476,
+    "jamshidian_price": 0.014493659052811667,
+    "tree_price": 0.014497592990565907,
+    "calibration_error_rel": -0.0005561026800041668
+   },
+   {
+    "expiry": 4,
+    "tenor": 2,
+    "strike": 0.02891332233804991,
+    "market_price": 0.011004990893947086,
+    "jamshidian_price": 0.011011915531830205,
+    "tree_price": 0.01101319878556293,
+    "calibration_error_rel": 0.0006292270434251623
+   },
+   {
+    "expiry": 5,
+    "tenor": 1,
+    "strike": 0.02970481708400186,
+    "market_price": 0.006061942486293425,
+    "jamshidian_price": 0.0060734812391545715,
+    "tree_price": 0.006073007808989483,
+    "calibration_error_rel": 0.0019034744864763198
+   }
+  ],
+  "bermudan_tree": 0.021443728109860425,
+  "bermudan_lsmc": 0.021450836790134882,
+  "bermudan_lsmc_se": 2.1324941004841876e-05,
+  "bermudan_strike": 0.027623687260436458,
+  "europeans_at_bermudan_strike": [
+   0.0143335897135948,
+   0.01616420867316531,
+   0.015262231389771258,
+   0.012151992612990404,
+   0.006991837114734913
+  ],
+  "max_european": 0.01616420867316531,
+  "bermudan_over_max_european": 0.3266178718330828,
+  "bermudan_quantlib_10m": 214910.89606566253,
+  "bermudan_tree_10m": 214437.28109860426,
+  "bermudan_lsmc_10m": 214508.36790134883
+ },
+ "stress": [
+  {
+   "check": "Payer swaption 1y5y ATM, normal vol x0.5",
+   "value": 0.007169679597592399,
+   "reference": 0.014339359195184798,
+   "difference": -0.007169679597592399,
+   "metric": -0.007169679597592399,
+   "tolerance": 0.0,
+   "tolerance_type": "direction down",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Payer swaption 1y5y ATM, normal vol x2.0",
+   "value": 0.028678718390369597,
+   "reference": 0.014339359195184798,
+   "difference": 0.014339359195184798,
+   "metric": 0.014339359195184798,
+   "tolerance": 0.0,
+   "tolerance_type": "direction up",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Cap 5y ATM, normal vol x0.5",
+   "value": 0.010185479982746123,
+   "reference": 0.0202492447036759,
+   "difference": -0.010063764720929775,
+   "metric": -0.010063764720929775,
+   "tolerance": 0.0,
+   "tolerance_type": "direction down",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Cap 5y ATM, normal vol x2.0",
+   "value": 0.04043742837712754,
+   "reference": 0.0202492447036759,
+   "difference": 0.020188183673451644,
+   "metric": 0.020188183673451644,
+   "tolerance": 0.0,
+   "tolerance_type": "direction up",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Payer IRS 10y NPV, curves -200bp",
+   "value": -1584376.0693252415,
+   "reference": 323996.48979589244,
+   "difference": -1908372.559121134,
+   "metric": -1908372.559121134,
+   "tolerance": 0.0,
+   "tolerance_type": "direction down",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Payer swaption 1y5y strike fixed, curves -200bp",
+   "value": 6.65424766657962e-05,
+   "reference": 0.014339359195184798,
+   "difference": -0.014272816718519002,
+   "metric": -0.014272816718519002,
+   "tolerance": 0.0,
+   "tolerance_type": "direction down",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Cap 5y ATM strike fixed, curves -200bp",
+   "value": 0.0017614828557059093,
+   "reference": 0.0202492447036759,
+   "difference": -0.018487761847969988,
+   "metric": -0.018487761847969988,
+   "tolerance": 0.0,
+   "tolerance_type": "direction down",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "EUR call 1y strike fixed, EUR curve -200bp",
+   "value": 0.03552175206286163,
+   "reference": 0.023243034690057562,
+   "difference": 0.012278717372804067,
+   "metric": 0.012278717372804067,
+   "tolerance": 0.0,
+   "tolerance_type": "direction up",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Payer IRS 10y NPV, curves +200bp",
+   "value": 1899721.8195958335,
+   "reference": 323996.48979589244,
+   "difference": 1575725.329799941,
+   "metric": 1575725.329799941,
+   "tolerance": 0.0,
+   "tolerance_type": "direction up",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Payer swaption 1y5y strike fixed, curves +200bp",
+   "value": 0.08652004356621645,
+   "reference": 0.014339359195184798,
+   "difference": 0.07218068437103166,
+   "metric": 0.07218068437103166,
+   "tolerance": 0.0,
+   "tolerance_type": "direction up",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "Cap 5y ATM strike fixed, curves +200bp",
+   "value": 0.08146667160992371,
+   "reference": 0.0202492447036759,
+   "difference": 0.06121742690624782,
+   "metric": 0.06121742690624782,
+   "tolerance": 0.0,
+   "tolerance_type": "direction up",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "EUR call 1y strike fixed, EUR curve +200bp",
+   "value": 0.014133713467777262,
+   "reference": 0.023243034690057562,
+   "difference": -0.0091093212222803,
+   "metric": -0.0091093212222803,
+   "tolerance": 0.0,
+   "tolerance_type": "direction down",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "S&P 500 put 1y ATM, vol x0.5",
+   "value": 239.3664703013885,
+   "reference": 571.1516184044527,
+   "difference": -331.7851481030642,
+   "metric": -331.7851481030642,
+   "tolerance": 0.0,
+   "tolerance_type": "direction down",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "S&P 500 put 1y ATM, vol x2.0",
+   "value": 1233.8468948102518,
+   "reference": 571.1516184044527,
+   "difference": 662.6952764057991,
+   "metric": 662.6952764057991,
+   "tolerance": 0.0,
+   "tolerance_type": "direction up",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "HW Bermudan 1y5y, sigma x0.5",
+   "value": 0.01101148262143073,
+   "reference": 0.021450224928684074,
+   "difference": -0.010438742307253345,
+   "metric": -0.010438742307253345,
+   "tolerance": 0.0,
+   "tolerance_type": "direction down",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "HW Bermudan 1y5y, sigma x2.0",
+   "value": 0.04247308390959177,
+   "reference": 0.021450224928684074,
+   "difference": 0.021022858980907697,
+   "metric": 0.021022858980907697,
+   "tolerance": 0.0,
+   "tolerance_type": "direction up",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "HW Bermudan 1y5y, a=1e-4 above a=0.2 (sigma fixed)",
+   "value": 0.02245548984308289,
+   "reference": 0.014612746424822331,
+   "difference": 0.007842743418260559,
+   "metric": 0.007842743418260559,
+   "tolerance": 0.0,
+   "tolerance_type": "direction up",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check": "HW Bermudan prices finite for a=1e-4 and a=0.2",
+   "value": 0.02245548984308289,
+   "reference": 0.014612746424822331,
+   "difference": 0.007842743418260559,
+   "metric": 0.0,
+   "tolerance": 0.0,
+   "tolerance_type": "finite",
+   "passed": true,
+   "note": ""
+  }
+ ],
+ "mc_convergence": {
+  "rows": [
+   {
+    "paths": 1000,
+    "se_mean": 4.957633853037941,
+    "price_mean": 43.75857056211407,
+    "price_sd_across_seeds": 6.114101740118586
+   },
+   {
+    "paths": 10000,
+    "se_mean": 1.5912633763351627,
+    "price_mean": 45.199201361485635,
+    "price_sd_across_seeds": 0.9785343648223814
+   },
+   {
+    "paths": 100000,
+    "se_mean": 0.5046565827309788,
+    "price_mean": 45.17054341622128,
+    "price_sd_across_seeds": 0.3644095713037077
+   },
+   {
+    "paths": 1000000,
+    "se_mean": 0.15872255566888877,
+    "price_mean": 44.83652254253983,
+    "price_sd_across_seeds": null
+   }
+  ],
+  "log_log_slope": -0.498265352804278
+ },
+ "hw_convergence": [
+  {
+   "steps_per_year": 3,
+   "european_tree": 0.013159270638302049,
+   "european_jamshidian": 0.0143335897135948,
+   "european_rel_error": -0.08192777236946858,
+   "bermudan_tree": 0.021674883673431657
+  },
+  {
+   "steps_per_year": 6,
+   "european_tree": 0.013826481384055737,
+   "european_jamshidian": 0.0143335897135948,
+   "european_rel_error": -0.03537901807375532,
+   "bermudan_tree": 0.02132374527124452
+  },
+  {
+   "steps_per_year": 12,
+   "european_tree": 0.014112421160233122,
+   "european_jamshidian": 0.0143335897135948,
+   "european_rel_error": -0.015430088190113933,
+   "bermudan_tree": 0.021508839005748296
+  },
+  {
+   "steps_per_year": 24,
+   "european_tree": 0.014240362800600091,
+   "european_jamshidian": 0.0143335897135948,
+   "european_rel_error": -0.006504086893619365,
+   "bermudan_tree": 0.021430458719577602
+  },
+  {
+   "steps_per_year": 48,
+   "european_tree": 0.014297774679898064,
+   "european_jamshidian": 0.0143335897135948,
+   "european_rel_error": -0.0024986785873162276,
+   "bermudan_tree": 0.021450224928684074
+  },
+  {
+   "steps_per_year": 96,
+   "european_tree": 0.014322546055632516,
+   "european_jamshidian": 0.0143335897135948,
+   "european_rel_error": -0.000770473983346287,
+   "bermudan_tree": 0.02144807421488864
+  },
+  {
+   "steps_per_year": 192,
+   "european_tree": 0.014332307744717207,
+   "european_jamshidian": 0.0143335897135948,
+   "european_rel_error": -8.943808935579778e-05,
+   "bermudan_tree": 0.021443728109860425
+  }
+ ]
+}

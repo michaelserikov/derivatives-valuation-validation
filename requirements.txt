@@ -1,0 +1,9 @@
+numpy
+scipy
+pandas
+requests
+matplotlib
+QuantLib
+openpyxl
+formulas
+pytest

@@ -1,0 +1,37 @@
+[
+ {
+  "instrument": "EUR IRS (OIS-discounted, Euribor projection)",
+  "level": "Level 2",
+  "reason": "Inputs are observable swap and Euribor curves; with a government-curve proxy the study uses a proxy for those inputs, but with real market quotes the level would be 2."
+ },
+ {
+  "instrument": "Cap/floor and European swaption",
+  "level": "Level 2 (3 for illiquid expiry/tenor/strike)",
+  "reason": "Market normal vols are observable for liquid points; off-grid points or illiquid tenors use extrapolated vols (Level 3). In this study the volatility is assumed, so the numbers are Level 3 by construction."
+ },
+ {
+  "instrument": "Bermudan swaption (Hull-White)",
+  "level": "Level 2 or 3",
+  "reason": "Level 2 when the model is calibrated to quoted co-terminal swaption vols and the unobservable mean reversion is not significant to the value; Level 3 when it is. Here the vols are assumed."
+ },
+ {
+  "instrument": "EUR/USD forward and FX option (25-delta, ATM)",
+  "level": "Level 2",
+  "reason": "Forward points and ATM and risk-reversal vols are quoted; the study uses realised volatility as a proxy, so the vol input is assumed."
+ },
+ {
+  "instrument": "S&P 500 option (1y)",
+  "level": "Level 2",
+  "reason": "Listed index options are quoted; the 1y vol here is the VIX level (30 day) as a proxy, so assumed."
+ },
+ {
+  "instrument": "Up-and-out barrier option",
+  "level": "Level 3",
+  "reason": "Barrier option prices depend on the vol smile and are not quoted."
+ },
+ {
+  "instrument": "CVA/DVA adjustment",
+  "level": "Level 3",
+  "reason": "Hazard rates (100 bp and 60 bp) are assumed; with CDS-implied hazards the level would be 2 or 3."
+ }
+]

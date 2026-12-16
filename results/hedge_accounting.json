@@ -1,0 +1,21 @@
+{
+ "fixed_rate_hyp": -0.006311985628950037,
+ "fixed_rate_swap": -0.006317781723453764,
+ "regression_slope": 1.0006173291983118,
+ "regression_intercept": -38.5433010289383,
+ "regression_r2": 0.9999847822388199,
+ "n_quarters": 20,
+ "designation": "2021-01-04",
+ "notional": 10000000.0,
+ "final_cum_swap": 1224597.1182791612,
+ "final_cum_hyp": 1224611.995558279,
+ "final_dollar_offset_cum": 0.9999878514344365,
+ "final_oci_cum": 1224597.1182791612,
+ "final_pnl_ineffective_cum": 0.0,
+ "max_pnl_ineffective_cum": 1192.8408737338614,
+ "period_dollar_offset_min": 0.9852828749758942,
+ "period_dollar_offset_max": 1.3978354780668416,
+ "max_credit_adj": 9971.940420833467,
+ "max_abs_credit_adj_effect_cum": 9971.940420833416,
+ "peak_fv_swap": 1120836.179825544
+}
