@@ -70,3 +70,5 @@ python 08_report.py
 cd ..
 pytest -q
 ```
+
+Code: MIT licence. Data keep the licences of their sources.
